@@ -148,7 +148,7 @@ update-alternatives --config java
 ```
 Then choose the Java 8 install option.
 
-###Allow `pasta` user to run Tomcat
+### Allow `pasta` user to run Tomcat
 ```shell
 chown -R pasta:pasta /usr/local/tomcat
 ```
