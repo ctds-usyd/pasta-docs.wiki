@@ -7,7 +7,7 @@ These instructions were written for installing PASTA on a Debian 8 (Jessie) mach
 adduser pasta
 ```
 
-### Install OpenJDK
+### Install Java
 These instructions adapted from [this Dockerfile](https://github.com/docker-library/openjdk/blob/445f8b8d18d7c61e2ae7fda76d8883b5d51ae0a5/8-jre/Dockerfile).
 
 ```shell
@@ -111,5 +111,44 @@ if ! echo "$nativeLines" | grep 'INFO: Loaded APR based Apache Tomcat Native lib
     echo >&2 "$nativeLines"; \
     exit 1; \
 fi
+```
 
+### Install MySQL
+```shell
+apt-get install -y mysql-server-5.5
+```
+Run `mysql -u root -p` to log in using the password that was set up in the install, then run the following:
+```mysql
+create database pasta;
+create user 'pastauser'@'localhost' identified by 'pastauser';
+grant all on pasta.* to 'pastauser' identified by 'pastauser';
+```
+Use any password you want instead of `identified by 'pastauser'`.
+
+### Setup Git repository
+```shell
+apt-get install -y git-all
+git clone https://bitbucket.org/gramoli/arrabbiata /home/pasta/arrabbiata
+```
+
+### Configure PASTA properties
+Open `/home/pasta/arrabbiata/war/WEB-INF/classes/database.properties` and change the username to `pastauser` and password to the one you set.
+
+Open `/home/pasta/arrabbiata/war/WEB-INF/classes/project.properties` and change `project.location` to `/home/pasta/content/`.
+
+### Install tools to make the application
+```shell
+export JAVA_HOME=/usr/lib/jvm/java-1.8.0-openjdk-amd64/
+apt-get install -y maven ant openjdk-8-jdk-headless=8u121-b13-1~bpo8+1
+```
+
+Use Java 8 for the `java` command:
+```shell
+update-alternatives --config java
+```
+Then choose the Java 8 install option.
+
+###Allow `pasta` user to run Tomcat
+```shell
+chown -R pasta:pasta /usr/local/tomcat
 ```
