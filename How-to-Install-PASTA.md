@@ -8,7 +8,9 @@ adduser pasta
 ```
 
 ### Install Java
-These instructions adapted from [this Dockerfile](https://github.com/docker-library/openjdk/blob/445f8b8d18d7c61e2ae7fda76d8883b5d51ae0a5/8-jre/Dockerfile).
+These instructions were adapted from [this Dockerfile](https://github.com/docker-library/openjdk/blob/445f8b8d18d7c61e2ae7fda76d8883b5d51ae0a5/8-jre/Dockerfile).
+
+Note: these very specific instructions will result in installing OpenJDK JRE version 8u121. Alternative methods to install this JRE are also acceptable.
 
 ```shell
 apt-get update
@@ -37,6 +39,8 @@ apt-get install -y \
 
 ### Install Apache Tomcat
 These instructions were adapted from [this Dockerfile](https://github.com/docker-library/tomcat/blob/64166c6cb450e6701d7b493d1d296c6c1c972a1e/8.5/jre8/Dockerfile).
+
+Note: these very specific instructions result in installing Apache Tomcat 8.5.13. Any method to install Tomcat 8 will also work, however it is recommended that you still install to `/usr/local/tomcat`.
 
 ```shell
 export CATALINA_HOME=/usr/local/tomcat
