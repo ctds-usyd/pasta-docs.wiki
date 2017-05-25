@@ -33,7 +33,7 @@ As well as the fields listed above, this section has the following fields:
 <hr>
 
 <dt>Allow group work</dt>
-<dd>Check this box to allow students to form groups for group work. See the rest of the group work related fields and details about how to set up group work on the page [How to Allow Group Work](https://github.com/ctds-usyd/pasta-docs/wiki/How-to-Allow-Group-Work).</dd>
+<dd>Check this box to allow students to form groups for group work. See the rest of the group work related fields and details about how to set up group work on the page <a href='https://github.com/ctds-usyd/pasta-docs/wiki/How-to-Allow-Group-Work'>How to Allow Group Work</a>.</dd>
 <hr>
 
 <dt>Count submissions that have failed to compile</dt>
