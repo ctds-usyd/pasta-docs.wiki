@@ -168,13 +168,13 @@ University of Sydney staff can refer to [this page]() for information on how to 
 Assuming MATLAB R2016b has been installed at `/usr/local/MATLAB`:
 
 ```shell
-sudo groupadd matlab
-sudo chgrp -R matlab /usr/local/MATLAB/
-sudo chgrp -R matlab /home/pasta/.matlab/R2016b/
-sudo usermod -aG matlab pasta
-sudo usermod -aG matlab pastasandbox
-sudo chmod g+s /home/pasta/.matlab/
-sudo chmod g+s /home/pasta/.matlab/R2016b
+groupadd matlab
+chgrp -R matlab /usr/local/MATLAB/
+chgrp -R matlab /home/pasta/.matlab/R2016b/
+usermod -aG matlab pasta
+usermod -aG matlab pastasandbox
+chmod g+s /home/pasta/.matlab/
+chmod g+s /home/pasta/.matlab/R2016b
 setfacl -d -m group:matlab:rwx /home/pasta/.matlab/R2016b/
 setfacl -m group:matlab:rwx /home/pasta/.matlab/R2016b/
 ```
