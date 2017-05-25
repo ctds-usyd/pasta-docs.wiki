@@ -1,5 +1,6 @@
 The following instructions describe how to setup a server for install of PASTA.
 
+## Setting up the Server
 These instructions were written for installing PASTA on a Debian 8 (Jessie) machine.
 ### Create `pasta` user
 
@@ -182,3 +183,19 @@ chmod g+s /home/pasta/.matlab/R2016b
 setfacl -d -m group:matlab:rwx /home/pasta/.matlab/R2016b/
 setfacl -m group:matlab:rwx /home/pasta/.matlab/R2016b/
 ```
+
+## Building the Application
+Open `/home/pasta/arrabbiata/build.properties` and change the `appserver.home` variable to your Tomcat home directory (e.g. `/usr/local/tomcat`).
+
+```shell
+cd /home/pasta/arrabbiata
+ant cycle
+```
+
+## Starting the application
+Login as `pasta`, and run the following:
+```shell
+/usr/local/tomcat/bin/catalina.sh run
+```
+
+The webapp should now be available at `http://localhost:8080/PASTA`.
