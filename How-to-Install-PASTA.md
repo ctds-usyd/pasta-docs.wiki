@@ -125,10 +125,10 @@ apt-get install -y mysql-server-5.5
 Run `mysql -u root -p` to log in using the password that was set up in the install, then run the following:
 ```mysql
 create database pasta;
-create user 'pastauser'@'localhost' identified by 'pastauser';
-grant all on pasta.* to 'pastauser' identified by 'pastauser';
+create user 'pastauser'@'localhost' identified by 'yourpassword';
+grant all on pasta.* to 'pastauser' identified by 'yourpassword';
 ```
-Use any password you want instead of `identified by 'pastauser'`.
+Use any password you want instead of `yourpassword`.
 
 ### Setup Git repository
 ```shell
