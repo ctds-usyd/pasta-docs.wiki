@@ -152,3 +152,29 @@ Then choose the Java 8 install option.
 ```shell
 chown -R pasta:pasta /usr/local/tomcat
 ```
+
+### Additional setup for running submissions
+```shell
+useradd pastasandbox -u 1001
+apt-get install -y gcc g++
+```
+
+## Installing MATLAB
+This section is only required if you wish users to be able to run MATLAB submissions. If MATLAB is already installed on the server, skip to the section on "Configuring MATLAB".
+
+University of Sydney staff can refer to [this page]() for information on how to install MATLAB.
+
+### Configuring MATLAB
+Assuming MATLAB R2016b has been installed at `/usr/local/MATLAB`:
+
+```shell
+sudo groupadd matlab
+sudo chgrp -R matlab /usr/local/MATLAB/
+sudo chgrp -R matlab /home/pasta/.matlab/R2016b/
+sudo usermod -aG matlab pasta
+sudo usermod -aG matlab pastasandbox
+sudo chmod g+s /home/pasta/.matlab/
+sudo chmod g+s /home/pasta/.matlab/R2016b
+setfacl -d -m group:matlab:rwx /home/pasta/.matlab/R2016b/
+setfacl -m group:matlab:rwx /home/pasta/.matlab/R2016b/
+```
