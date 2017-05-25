@@ -7,3 +7,5 @@ In order to build the PASTA application on install, the following software is re
 * Apache Maven 3
 * Apache Ant 1.9
 * Java JDK 1.8
+
+See [How to Install PASTA](https://github.com/ctds-usyd/pasta-docs/wiki/How-to-Install-PASTA) for instructions on installing PASTA from scratch.
