@@ -21,6 +21,7 @@ Students are to write a program that takes command-line arguments and prints the
 1. Click "Create" to create the assessment. You will be taken to the full assessment details page.
 
 In the list of all assessments (click on the "Assessments" tab), this is what now appears for our Echo assessment:
+
 ![assessment create result](https://github.com/ctds-usyd/pasta-docs/blob/master/images/create-assessment-result.png)
 
 ## Modifying the Assessment
