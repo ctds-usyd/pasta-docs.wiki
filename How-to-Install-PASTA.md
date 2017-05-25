@@ -162,7 +162,7 @@ apt-get install -y gcc g++
 ## Installing MATLAB
 This section is only required if you wish users to be able to run MATLAB submissions. If MATLAB is already installed on the server, skip to the section on "Configuring MATLAB".
 
-University of Sydney staff can refer to [this page]() for information on how to install MATLAB.
+Since installation of MATLAB is heavily dependant on your licence and distribution, the details of installing MATLAB are left to the user.
 
 ### Configuring MATLAB
 Assuming MATLAB R2016b has been installed at `/usr/local/MATLAB`:
