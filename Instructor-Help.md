@@ -1,5 +1,5 @@
 The following processes are explained here:
 * [Creating an assessment](https://github.com/ctds-usyd/pasta-docs/wiki/Creating-an-Assessment)
-* Releasing an assessment
-* Creating a unit test module
-* Creating a hand marking module
+* [Releasing an assessment](https://github.com/ctds-usyd/pasta-docs/wiki/Releasing-an-Assessment)
+* [Creating a unit test module](https://github.com/ctds-usyd/pasta-docs/wiki/Creating-a-Unit-Test-Module)
+* [Creating a hand marking module](https://github.com/ctds-usyd/pasta-docs/wiki/Creating-a-Hand-Marking-Module)
