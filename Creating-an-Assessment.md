@@ -120,4 +120,6 @@ Once these are completed, they are to be worth equal marks (5 marks each in this
 
 ![select modules](https://github.com/ctds-usyd/pasta-docs/blob/master/images/select-modules.png)
 
+Note that since we are using a module with simple input/output tests, we need to set the Solution Name for the assessment. Set that to `Echo`.
+
 Now whenever a student submits for this assessment, the "Echo Test Command Line" unit test module will be run against their code, and the results will be immediately visible. At any point, you can go to the submission and click "Mark submission" to fill out the "Echo Command Line" hand marking module for that submission.
