@@ -119,3 +119,5 @@ Now we will set up a unit test module and a hand marking module for this assessm
 Once these are completed, they are to be worth equal marks (5 marks each in this case), so we will include them with equal weights:
 
 ![select modules](https://github.com/ctds-usyd/pasta-docs/blob/master/images/select-modules.png)
+
+Now whenever a student submits for this assessment, the "Echo Test Command Line" unit test module will be run against their code, and the results will be immediately visible. At any point, you can go to the submission and click "Mark submission" to fill out the "Echo Command Line" hand marking module for that submission.
