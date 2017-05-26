@@ -197,5 +197,13 @@ Login as `pasta`, and run the following:
 ```shell
 /usr/local/tomcat/bin/catalina.sh run
 ```
-
 The webapp should now be available at `http://localhost:8080/PASTA`.
+
+## Setting up Permissions
+Once the application has started up for the first time, log into the `pasta` database and run the following command, substituting `username` for your username:
+```mysql
+INSERT INTO users(username, permission_level, active) VALUES ('username', 'INSTRUCTOR', 1);
+```
+
+Log in to PASTA using the username you set (no password by default) and go to the 'Admin' tab. In the 'Authentication System' section, choose an authentication system that suits you; e.g. 'LDAP' for University of Sydney unikey authentication.
+
