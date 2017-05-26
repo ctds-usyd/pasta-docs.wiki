@@ -52,6 +52,35 @@ As well as the fields listed above, this section has the following fields:
 <dd>You can upload a custom validator that will be run to check the validity of a submission before it is accepted. These validators are able to reject submissions as well as accept them with feedback. See <a href='https://github.com/ctds-usyd/pasta-docs/wiki/Custom-Submission-Validators'>Custom Submission Validators</a> for help on creating a validator.</dd>
 </dl>
 
+### Release Rule
+This section allows you to set a rule for how the assessment is to be released to students; i.e. when they can see the assessment on their home page. Click on "Set release rule" if none have been set, or "Modify release rule" to change an existing rule.
+
+For detailed help on how to do this, see [Releasing an Assessment](https://github.com/ctds-usyd/pasta-docs/wiki/Releasing-an-Assessment).
+
+### Description
+You are able to set a detailed description of the assessment here. This description will appear to the students when they view assessment details. Click on "Modify Description" to see the editor. This editor has many features, including adding of tables and LaTeX-style equations.
+
+Note: Since in the end the resulting HTML will be inserted into PASTA, if you know how, you can make use of some of PASTA's own CSS for changing the styling on the description.
+
+### Modules
+Here you will decide which modules (unit tests, hand marking and competitions) will contribute marks towards your assessment.
+
+Each module has the following fields:
+<dl>
+<dt>Selected</dt>
+<dd>Whether or not this module is to be included in this assessment. Selected rows will be highlighted. Click on this checkbox to toggle it.</dd>
+<dt>Weighting</dt>
+<dd>The weight of this module. The simplest way to use weightings is to enter the number of marks that the module is worth, however if you have three modules (two unit tests and one hand marking template), and you want the marks to be split evenly between unit tests and hand marking, you might enter a weight of 1 for each of the unit tests, and 2 for the hand marking. If your assessment has a "Marks" value of 10, that would equate to each unit test being worth 2.5 marks, and the hand marking being worth 5 marks.</dd>
+<dt>Group Work</dt>
+<dd>Whether or not this module is to be counted as group work. It is fine to have some non-group work ("individual" work) and some group work components; students will have to specify whether each submission they make is for the group of for their own individual work. See <a href='https://github.com/ctds-usyd/pasta-docs/wiki/How-to-Allow-Group-Work'>How to Allow Group Work</a> for more details.</dd>
+</dl>
+
+Unit test modules have an extra field:
+<dl>
+<dt>Secret</dt>
+<dd>Whether or not this unit test module will be secret. If a unit test module is secret, the results of the unit tests will not be shown to students until after the due date (or late submissions date, if that is not empty). Before this date, the students will see boxes for the secret tests, just not the names of the tests nor whether they have passed/failed.</dd>
+</dl>
+
 ## Example Assessment
 Students are to write a program that takes command-line arguments and prints them out, one on each line. This assessment should be language-agnostic, i.e. the students should be able to submit in any language available on PASTA.
 
@@ -75,6 +104,8 @@ Now on the assessment details page, let's set the category to `Assignments` so t
 
 ![category change result](https://github.com/ctds-usyd/pasta-docs/blob/master/images/set-category-result.png)
 
-Our assessment is to be released on 01/07/2017, and only to one of the classes in our course. Perhaps each class will have its own assessment. Click on "Set release rule" to set this. For detailed help on how to do this, see [Releasing an Assessment](https://github.com/ctds-usyd/pasta-docs/wiki/Releasing-an-Assessment).
+Our assessment is to be released on 01/10/2017, and only to one of the classes in our course. Perhaps each class will have its own assessment. Click on "Set release rule" to set this. We will need an "AND" rule for setting a requirement that both the specific date has passed and the student is in the class `class1`.
 
 ![set release rule](https://github.com/ctds-usyd/pasta-docs/blob/master/images/set-release-rule.png)
+
+We can set a detailed 
