@@ -20,20 +20,24 @@ For the row headers (down the left hand side of the rubric):
 <dd>This represents the weight of this row out of the whole table. If some rows are more important, give them higher weights. When the module is saved, these weights will be normalised to be between 0 and 1, so they will then represent a fraction of the total marks value of the module.</dd>
 </dl>
 
+You can reorder the rows in the rubric by clicking and dragging the background of the row.
+
 For the column headers (along the top of the rubric):
 <dl>
 <dt>Name</dt>
-<dd></dd>
+<dd>A label for this percentage band. For example the default rubric has columns "Poor", "Acceptable", and "Excellent".</dd>
 <dt>Weight</dt>
-<dd></dd>
+<dd>This column represents the fraction of full marks for each row, and so must be in the range [0, 1]. For example if "Acceptable" was given 0.5, then any rows marked as acceptable would be given 50% of the marks for that row.</dd>
 </dl>
+
+Columns will be reordered automatically to be from lowest weight (left) to highest weight (right).
 
 For each cell:
 <dl>
 <dt>Value</dt>
-<dd></dd>
+<dd>This is automatically calculated by multiplying the row weight by the column weight. When the row weights are normalised (either by you or by saving the module), this value represents the fraction of the whole module that the student would get if they had this cell chosen.</dd>
 <dt>Comment</dt>
-<dd></dd>
+<dd>An option description of this column for this row. For example if the row was "Code Formatting" and the column is "Excellent", the comment might say "Good use of indentation and consistent bracketing style."</dd>
 </dl>
 
 ### Deleting rows, columns and cells
