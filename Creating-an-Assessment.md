@@ -108,4 +108,6 @@ Our assessment is to be released on 01/10/2017, and only to one of the classes i
 
 ![set release rule](https://github.com/ctds-usyd/pasta-docs/blob/master/images/set-release-rule.png)
 
-We can set a detailed 
+We will set a description of what the students need to do, along with a few examples:
+
+![set description](https://github.com/ctds-usyd/pasta-docs/blob/master/images/set-description.png)
