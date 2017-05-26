@@ -111,3 +111,11 @@ Our assessment is to be released on 01/10/2017, and only to one of the classes i
 We will set a description of what the students need to do, along with a few examples:
 
 ![set description](https://github.com/ctds-usyd/pasta-docs/blob/master/images/set-description.png)
+
+Now we will set up a unit test module and a hand marking module for this assessment. See the respective pages on these tasks to see how they are set up:
+* [Creating a Unit Test Module](https://github.com/ctds-usyd/pasta-docs/wiki/Creating-a-Unit-Test-Module)
+* [Creating a Hand Marking Module](https://github.com/ctds-usyd/pasta-docs/wiki/Creating-a-Hand-Marking-Module)
+
+Once these are completed, they are to be worth equal marks (5 marks each in this case), so we will include them with equal weights:
+
+![select modules](https://github.com/ctds-usyd/pasta-docs/blob/master/images/select-modules.png)
