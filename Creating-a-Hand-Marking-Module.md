@@ -41,5 +41,11 @@ Columns will be reordered automatically to be from lowest weight (left) to highe
 </dl>
 
 ### Deleting rows, columns and cells
+To delete a row, column or cell, just click on the delete button in the row header, column header or cell respectively. When hovering your mouse over the delete button, you will be shown which cells will be removed.
+
+If you delete an individual cell, that cell will simply not be available to click on when marking. This may be case when one of the rows is simply did or did not perform some task, and should only have a 0% and 100% column option.
 
 ### Adding new rows, columns and cells
+To add back a deleted cell, simply click the "New cell" button inside the deleted cell.
+
+To add a new column or row, click the "More columns" or "More rows" buttons under the rubric. You can rearrange rows by clicking and dragging the row background, and columns will automatically order themselves by weight.
