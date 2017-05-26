@@ -41,14 +41,15 @@ As well as the fields listed above, this section has the following fields:
 <hr>
 
 <dt>Solution name</dt>
-<dd></dd>
+<dd>The is the expected name of the main submission file (without extension). This is only necessary when you are using the simple input/output tests (usually with multiple languages, though this is not necessary). For example if you are expecting users to submit <code>MyProgram.java<code> then this should be set to <code>MyProgram</code>.</dd>
 
 <dt>Allowed languages</dt>
-<dd></dd>
+<dd>The list of allowed submission languages for this assessment. Choose the expected languages from the list,
+ or leave it blank to allow all available languages.</dd>
 <hr>
 
 <dt>Upload custom validator</dt>
-<dd></dd>
+<dd>You can upload a custom validator that will be run to check the validity of a submission before it is accepted. These validators are able to reject submissions as well as accept them with feedback. See <a href='https://github.com/ctds-usyd/pasta-docs/wiki/Custom-Submission-Validators'>Custom Submission Validators</a> for help on creating a validator.</dd>
 </dl>
 
 ## Example Assessment
