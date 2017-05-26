@@ -68,7 +68,13 @@ In the list of all assessments (click on the "Assessments" tab), this is what no
 
 ![assessment create result](https://github.com/ctds-usyd/pasta-docs/blob/master/images/create-assessment-result.png)
 
+Note the gear icon, which indicates that the assessment has not yet had a release rule set. That means that no students can see this assessment.
+
 ### Filling in the details
 Now on the assessment details page, let's set the category to `Assignments` so that this Echo assessment appears in the Assignments category on the main page.
 
 ![category change result](https://github.com/ctds-usyd/pasta-docs/blob/master/images/set-category-result.png)
+
+Our assessment is to be released on 01/07/2017, and only to one of the classes in our course. Perhaps each class will have its own assessment. Click on "Set release rule" to set this. For detailed help on how to do this, see [Releasing an Assessment](https://github.com/ctds-usyd/pasta-docs/wiki/Releasing-an-Assessment).
+
+![set release rule](https://github.com/ctds-usyd/pasta-docs/blob/master/images/set-release-rule.png)
