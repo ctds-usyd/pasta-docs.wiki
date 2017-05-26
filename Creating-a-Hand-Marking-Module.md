@@ -12,7 +12,7 @@ When the rubric is marked, the tutor or instructor will choose one column from e
 
 ## Modifying the Hand Marking Module
 ### Fields
-For the row headers (down the left hand side of the rubric):
+#### For the row headers (down the left hand side of the rubric):
 <dl>
 <dt>Name</dt>
 <dd>This is the name of the attribute being tested. You should keep this relatively short and concise; e.g. "Code Formatting".</dd>
@@ -22,7 +22,7 @@ For the row headers (down the left hand side of the rubric):
 
 You can reorder the rows in the rubric by clicking and dragging the background of the row.
 
-For the column headers (along the top of the rubric):
+#### For the column headers (along the top of the rubric):
 <dl>
 <dt>Name</dt>
 <dd>A label for this percentage band. For example the default rubric has columns "Poor", "Acceptable", and "Excellent".</dd>
@@ -32,7 +32,7 @@ For the column headers (along the top of the rubric):
 
 Columns will be reordered automatically to be from lowest weight (left) to highest weight (right).
 
-For each cell:
+#### For each cell:
 <dl>
 <dt>Value</dt>
 <dd>This is automatically calculated by multiplying the row weight by the column weight. When the row weights are normalised (either by you or by saving the module), this value represents the fraction of the whole module that the student would get if they had this cell chosen.</dd>
