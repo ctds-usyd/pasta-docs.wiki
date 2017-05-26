@@ -41,7 +41,7 @@ As well as the fields listed above, this section has the following fields:
 <hr>
 
 <dt>Solution name</dt>
-<dd>The is the expected name of the main submission file (without extension). This is only necessary when you are using the simple input/output tests (usually with multiple languages, though this is not necessary). For example if you are expecting users to submit <code>MyProgram.java<code> then this should be set to <code>MyProgram</code>.</dd>
+<dd>The is the expected name of the main submission file (without extension). This is only necessary when you are using the simple input/output tests (usually with multiple languages, though this is not necessary). For example if you are expecting users to submit <code>MyProgram.java</code> then this should be set to <code>MyProgram</code>.</dd>
 
 <dt>Allowed languages</dt>
 <dd>The list of allowed submission languages for this assessment. Choose the expected languages from the list,
