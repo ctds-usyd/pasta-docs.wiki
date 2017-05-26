@@ -67,3 +67,8 @@ Our assessment "Echo" will be worth 10 marks, due at 5pm on 31/07/2017, and will
 In the list of all assessments (click on the "Assessments" tab), this is what now appears for our Echo assessment:
 
 ![assessment create result](https://github.com/ctds-usyd/pasta-docs/blob/master/images/create-assessment-result.png)
+
+### Filling in the details
+Now on the assessment details page, let's set the category to `Assignments` so that this Echo assessment appears in the Assignments category on the main page.
+
+![category change result](https://github.com/ctds-usyd/pasta-docs/blob/master/images/set-category-result.png)
