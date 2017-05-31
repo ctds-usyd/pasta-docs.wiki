@@ -1,4 +1,4 @@
-This page shows how to create a hand marking module, and demonstrates the creation of a hand marking module to continues the "Echo" example started on the [Creating an Assessment](https://github.com/ctds-usyd/pasta-docs/wiki/Creating-an-Assessment) page.
+This page shows how to create a hand marking module, and demonstrates the creation of a hand marking module to continue the "Echo" example started on the [Creating an Assessment](https://github.com/ctds-usyd/pasta-docs/wiki/Creating-an-Assessment) page.
 
 A hand marking module is designed to represent a marking rubric, structured as a table. Each row in the table corresponds to some attribute that you wish to mark on (e.g. "Code Formatting"), and each column represents a percentage of how well the student performed in the given attribute.
 
