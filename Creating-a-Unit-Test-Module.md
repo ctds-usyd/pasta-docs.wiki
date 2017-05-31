@@ -4,7 +4,7 @@ A unit test module consists of two parts, both of which are optional:
 1. The black box tests
 1. The JUnit test(s)
 
-## Execution plan of tests
+## Execution Plan of Tests
 When a student submits their code, it is sent to the queue for execution. If there are unit test modules attached to the assessment that the student submitted to, the following happens for each unit test module in order to test the submission:
 1. The student's submission is compiled (if applicable to the submission language). 
 1. Any black box tests that define command line arguments or input to the program are executed on the student's program. All output here is recorded for later use.
@@ -23,10 +23,10 @@ The unit test details page is broken down into several sections:
 ### Details
 <dl>
 <dt>Compatible languages</dt>
-<dd></dd>
+<dd>If this unit test module is to be used in an assessment, these languages are the only ones that students will be able to submit in. Submissions in other languages will be rejected.</dd>
 <hr/>
 <dt>Has been tested</dt>
-<dd></dd>
+<dd>In order to ensure the unit test module works, once you have set everything up, you need to do a test submission (see "Testing the module" section below). Once you have run a submission and the test shows results (regardless of whether the tests pass or fail), then you can mark the module as tested. All modules should be tested before being used in an assessment.</dd>
 <hr/>
 <dt>Custom JUnit Test Code - Upload code</dt>
 <dd></dd>
@@ -41,6 +41,8 @@ The unit test details page is broken down into several sections:
 #### Options
 
 #### Tests
+
+### Testing the module
 
 ### Latest test results
 
