@@ -49,3 +49,18 @@ If you delete an individual cell, that cell will simply not be available to clic
 To add back a deleted cell, simply click the "New cell" button inside the deleted cell.
 
 To add a new column or row, click the "More columns" or "More rows" buttons under the rubric. You can rearrange rows by clicking and dragging the row background, and columns will automatically order themselves by weight.
+
+## Example Hand Marking Module
+The module will extend the "Echo" example started on the [Creating an Assessment](https://github.com/ctds-usyd/pasta-docs/wiki/Creating-an-Assessment) page.
+
+Students' code will be marked by hand on formatting and variable naming, with each area being graded as "Poor", "Acceptable", "Good", "Excellent" corresponding to 0%, 50%, 75% and 100% respectively.
+
+Add a hand marking module with the name "Echo Command Line". You will be taken to the "Hand Marking Template" page and will see that the default template already looks similar to what we want.
+
+A couple of changes are required, however:
+1. Delete the "Code Reuse" row by clicking on the "Delete" link next to the row header, and then clicking "Confirm". Our students have not yet learned how to write functions, and so they will not have much code reuse in this assignment.
+1. Add another column by clicking on the "More columns" button. Rename the new column (the rightmost one) to "Good", and set the value to 0.75, which should make it the third column. The rubric should look something like this:  
+![hand marking empty](https://github.com/ctds-usyd/pasta-docs/blob/master/images/hand-marking-empty.png)
+1. Fill out the cells to give an appropriate description for each value of each area:  
+![hand marking filled](https://github.com/ctds-usyd/pasta-docs/blob/master/images/hand-marking-filled.png)
+1. Notice that the row values are currently 0.2 and 0.4. When saving the changes, we will be informed that these values will be scaled to be out of 1 (which would result in values of 0.333... and 0.666... respectively). We want these two areas to be weighted equally, so will change them both to 0.5.
