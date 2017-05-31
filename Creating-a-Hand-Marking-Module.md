@@ -64,3 +64,5 @@ A couple of changes are required, however:
 1. Fill out the cells to give an appropriate description for each value of each area:  
 ![hand marking filled](https://github.com/ctds-usyd/pasta-docs/blob/master/images/hand-marking-filled.png)
 1. Notice that the row weights are currently 0.2 and 0.4. When saving the changes, we will be informed that these values will be scaled to be out of 1 (which would result in values of 0.333... and 0.666... respectively). We want these two areas to be weighted equally, so will change them both to 0.5.
+
+This module is now ready to be added into the "Echo" assessment.
