@@ -105,3 +105,6 @@ public class MyValidator implements PASTASubmissionValidator {
 	}
 }
 ```
+
+After submitting a blank submission to this assessment, I get the following output:
+![validator output](https://github.com/ctds-usyd/pasta-docs/blob/master/images/validator-output.png)
