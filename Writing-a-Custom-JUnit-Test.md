@@ -73,6 +73,11 @@ public class PASTAJUnitTest {
 }
 ```
 
+When extending this class, you will need to import it, however you do not need to submit the class as part of the code; it will be provided for you:
+```java
+import pasta.PASTAJUnitTest
+```
+
 ## Accessing Submission Output
 As black box tests are run before any custom JUnit tests, by the time the custom tests are run, they will be able to examine the output from the black box tests.
 
@@ -100,3 +105,22 @@ This means that the test had the following attributes:
 * The exit code of the process was 0
 
 If the test case "testCase1" timed out, then the file `usermeta/testCase1.timedout` will be created, and if the same test case caused a segmentation fault, then the file `usermeta/testCase1.segfault` will be created. You can check for the presence of these files to determine if either of these two cases have occurred.
+
+## Interacting With Java Submissions
+If you wish to use the custom test to test Java submissions only, then you can interact with student submissions as you would using a normal JUnit test class.
+
+For example if the student was submitting a class called `StudentClass`, and you wanted to test the `doCalculation` method in this class, you might call it like this:
+
+```java
+assertEquals(4, StudentClass.doCalculation(8));
+```
+
+If you use test commands like this, crafty students can use compile errors to find out the inputs that you are giving their code. Because of this, it is recommended that any line of code that interacts with student code is obfuscated so that if the student were to see it, they won't gain any additional insight. For example, the line of code above should be written as:
+
+```java
+int input = 8;
+int actual = StudentClass.doCalculation(input);
+assertEquals(4, actual);
+```
+
+Now if the student removes their `doCalculation` method to get a compile error on the test, they will only see the line `int actual = StudentClass.doCalculation(input);`.
