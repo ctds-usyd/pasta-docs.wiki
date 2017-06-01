@@ -124,4 +124,4 @@ For each of the above test cases, we want to do the following:
     1. `a b|c`
 1. Each test should be set with "Compare user output" unchecked, as we will define the comparisons in our own custom unit test.
 
-Save the changes, and see [Writing a Custom JUnit Test](https://github.com/ctds-usyd/pasta-docs/wiki/Writing-a-Custom-JUnit-Test) for the next step.
+Save the changes, and see [Writing a Custom JUnit Test](https://github.com/ctds-usyd/pasta-docs/wiki/Writing-a-Custom-JUnit-Test#an-example) for the next step.
