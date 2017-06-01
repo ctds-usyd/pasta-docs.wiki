@@ -53,7 +53,7 @@ Black box tests are designed to be run as simple, multi-language tests that can 
 <dd>If your test cases have an expected output (the "Compare User Output" option is checked), you can tick this box to let the student see the difference between their output and the expected output. If this option is unchecked, students will see only pass/fail for the test.</dd>
 <dt>GCC Command Line Arguments</dt>
 <dd>For C submissions, these arguments will be passed to `gcc` for the compile step.</dd>
-</dl
+</dl>
 
 #### Tests
 Each test case represents the student program being executed once. Note that for languages that require compiling, the submission will be compiled only once for each module.
