@@ -94,3 +94,34 @@ If the test did not execute correctly (e.g. your custom code as a compilation er
 
 At any point you can click "Show full output" to see the full Apache Ant log of execution, to see what exactly happened during the execution process.
 
+## Example Unit Test Module
+Continuing the example of the "Echo" assignment, started on the [Creating an Assessment](https://github.com/ctds-usyd/pasta-docs/wiki/Creating-an-Assessment) page, we want to test various cases to see that the student can print out the program's command line arguments, one per line.
+
+For this, we want students to be able to submit in any language that PASTA supports, so we will have to execute the code using black box tests, however we want to have finer control over the output checking, so we will write a custom JUnit test class to compare the output.
+
+We want to test the following test cases:
+1. A single command line argument as a  base case.
+1. Multiple command line arguments, to ensure they are printed on separate lines.
+1. Quoted arguments, to ensure that we can send spaces in command line arguments.
+1. Escaped double quotes, to ensure we can send double quotation marks in command line arguments.
+1. Escaped single quotes, to ensure we can send single quotation marks in command line arguments.
+1. Mixed double and single quotes, to show test another method of using quotes in the arguments.
+1. Arguments containing commas (`,`)
+1. Arguments containing pipes (`|`)
+
+For each of the above test cases, we want to do the following:
+1. Click "Add New Test"
+1. Fill in the name of the test (e.g. "echoMixedQuotes"). Since these tests won't be used to compare output, their names won't be seen in the results list, so it does not matter if they are not descriptive. We will name them descriptively, however, and just use the same names for our custom test cases later on.
+1. Set the timeout to "2000" for a 2 second timeout.
+1. Set the command line arguments. This is what varies for each of our tests. We will use the following values for the eight tests mentioned above:
+    1. `hello`
+    1. `a b c`
+    1. `a "b c"`
+    1. `a '"b' 'c"'`
+    1. `a "'b" "c'"`
+    1. `a 'b "c" d'`
+    1. `a b,c`
+    1. `a b|c`
+1. Each test should be set with "Compare user output" unchecked, as we will define the comparisons in our own custom unit test.
+
+Save the changes, and see [Writing a Custom JUnit Test](https://github.com/ctds-usyd/pasta-docs/wiki/Writing-a-Custom-JUnit-Test) for the next step.
