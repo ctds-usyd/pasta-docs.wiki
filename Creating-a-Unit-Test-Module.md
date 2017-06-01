@@ -29,12 +29,19 @@ The unit test details page is broken down into several sections:
 <dd>In order to ensure the unit test module works, once you have set everything up, you need to do a test submission (see "Testing the module" section below). Once you have run a submission and the test shows results (regardless of whether the tests pass or fail), then you can mark the module as tested. All modules should be tested before being used in an assessment.</dd>
 <hr/>
 <dt>Custom JUnit Test Code - Upload code</dt>
-<dd></dd>
+<dd>Upload custom testing code here. Custom JUnit tests are used when you want to do more than just compare the program output with the expected output, or when you want to interact with Java submissions. See [Writing a Custom JUnit Test](https://github.com/ctds-usyd/pasta-docs/wiki/Writing-a-Custom-JUnit-Test) for details on how to write these tests.</dd>
 <dt>Submission base directory</dt>
-<dd></dd>
+<dd>If the submission is made up of parts, and only some of the submission is relevant to the unit testing code,
+ then use this field to set an expected base directory. For example if the students will be submitting some code to be auto-tested, and then a set of data files, instruct the students to submit the code in a <code>src</code>
+ directory, and set this field to <code>src</code>.</dd>
 <hr/>
 <dt>Accessory files - Upload new files</dt>
-<dd></dd>
+<dd>Accessory files are available to both students submissions when they are running, and custom unit tests.
+ Any uploaded accessory files are added to the same directory as the running code, and so are available using relative paths. For example, if your program requires reading from some input files, you might submit a zip file of several input files inside an <code>input</code> folder. The input files can then be read by the student submission; e.g. Your black box might pass the file location as a command line argument:
+<pre>./ReadFromFile input/data.txt</pre></dd>
+<dt>Allow students to write to accessory files</dt>
+<dd>By default, student cannot write over any files that they do not create themselves. If you tick this box,
+ students will be given write permissions on the accessory files, and so will be able to modify the files.</dd>
 </dl>
 
 ### Black box tests
