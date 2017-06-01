@@ -45,12 +45,52 @@ The unit test details page is broken down into several sections:
 </dl>
 
 ### Black box tests
+Black box tests are designed to be run as simple, multi-language tests that can provide input to the student submission, and check its output.
+
 #### Options
+<dl>
+<dt>Detailed error messages</dt>
+<dd>If your test cases have an expected output (the "Compare User Output" option is checked), you can tick this box to let the student see the difference between their output and the expected output. If this option is unchecked, students will see only pass/fail for the test.</dd>
+<dt>GCC Command Line Arguments</dt>
+<dd>For C submissions, these arguments will be passed to `gcc` for the compile step.</dd>
+</dl
 
 #### Tests
+Each test case represents the student program being executed once. Note that for languages that require compiling, the submission will be compiled only once for each module.
+
+To add a new test case, click "Add New Test" at the bottom of this section.
+
+The following options are present for each test case:
+<dl>
+<dt>Name</dt>
+<dd>The name of the unit test case. This name must be unique within the module, must contain only letters and numbers (no spaces), and must start with a letter. The name will be used to identify the test case, and if the test has an expected output, it will be the name shown to students in their results for this test case.</dd>
+<dt>Timeout</dt>
+<dd>The maximum time in milliseconds that the test should allow for execution. If the program takes longer than this, it will receive a TERM signal.</dd>
+<dt>Command Line Arguments</dt>
+<dd>Command line arguments that you would give to the program, exactly as you would write them on the command line. MATLAB will convert these arguments to the <code>varargin</code> function parameter for the function with the same name as the "Solution Name" for the relevant assessment. For example if the assessment solution name is "Echo", then the main function header for a MATLAB submission should be:
+<pre>function Echo(varargin)</pre></dd>
+<dt>Console Input</dt>
+<dd>The input to be given via standard input. This is done by copying the contents of this field into a file,
+ and using input stream redirection from the file to the program. This also means that the input stream will implicitly be followed by an <code>EOF</code> character.</dd>
+<dt>Compare user output</dt>
+<dd><p>There are two kinds of test case: ones that compare user output and ones that don't.
+<p>Test cases that do not compare user output are essentially just designed to run the program so that a custom unit test can examine the output later. It is entirely possible to have a set of black box tests where none of the test cases are comparing user output.
+<p>Test cases that do compare user output will be shown directly in unit test results as pass/fail tests. The output from these tests is still available afterwards for examination by a custom unit test.</dd>
+<dt>Expected Console Output</dt>
+<dd>The exact output that the program is expected to print to standard output. Whitespace is considered important.</dd>
+</dl>
 
 ### Testing the module
+Once all test components are prepared, you need to test the unit test on a sample submission to ensure that it runs correctly. To do this, simply click "Test Unit Test" at the bottom of the page, and upload a submission exactly as a student would.
+
+If you are using black box tests, you will also be required to choose a "Solution Name". A solution name is the expected name of the main submission file; for example if the students will submit a program called `Echo`, then the solution name should be "Echo", and the students can submit files such as `Echo.java`, `Echo.py`, etc.
+
+Click "Upload" to start the test running. The test will be run immediately (skipping the queue) and the page will be refreshed once the test has completed running. The test results will be available in the "Latest test results" section.
 
 ### Latest test results
+If the test ran successfully, then you will see the table showing unit test results (pass/fail/error), including any output from the tests. The table will have one row for each test case, where a test case is either one black box test case that has "compare user output" checked, or a method marked `@Test` in a custom JUnit test.
 
+If the test did not execute correctly (e.g. your custom code as a compilation error), then the execution and error details will be provided in full for you to examine.
+
+At any point you can click "Show full output" to see the full Apache Ant log of execution, to see what exactly happened during the execution process.
 
