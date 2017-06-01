@@ -75,15 +75,20 @@ public class PASTAJUnitTest {
 
 When extending this class, you will need to import it, however you do not need to submit the class as part of the code; it will be provided for you:
 ```java
-import pasta.PASTAJUnitTest
+import pasta.PASTAJUnitTest;
 ```
+
+## Writing a JUnit class
+PASTA uses JUnit 4. A tutorial for writing JUnit classes can be found [here](http://www.vogella.com/tutorials/JUnit/article.html#usingjuni4).
+
+**Note:** If your unit test will be directly calling student code, it is very important that you include test timeouts to the tests; e.g. `@Test(timeout=1000)`, as otherwise students who submit code with infinite loops will cause large delays to other students. 
 
 ## Accessing Submission Output
 As black box tests are run before any custom JUnit tests, by the time the custom tests are run, they will be able to examine the output from the black box tests.
 
 Test output is available at the relative directory `userout/`, where the output from a test case is stored in a file with the same name as the test. For example if there is a black box test called "testCase1" then any output that the submission generated will be stored in the file `userout/testCase1`. You can read this file and use JUnit's assertion and fail methods to determine if the user has passed the test.
 
-## Accessing Test Meta Information
+### Accessing Test Meta Information
 All tests will also generate meta information about the execution using the Unix `time` command, including running time, memory usage and exit code. Unit test meta information for a test called "testCase1" can be found in the file `usermeta/testCase1`.
 
 An example of the contents of this file:
@@ -124,3 +129,79 @@ assertEquals(4, actual);
 ```
 
 Now if the student removes their `doCalculation` method to get a compile error on the test, they will only see the line `int actual = StudentClass.doCalculation(input);`.
+
+## An Example
+Continuing the example of the "Echo" assignment, started on the [Creating an Assessment](https://github.com/ctds-usyd/pasta-docs/wiki/Creating-an-Assessment) page, we will write a custom test that is not Java-specific, and can be used to provide detailed feedback about the tests defined in the example from the [Creating a Unit Test Module](https://github.com/ctds-usyd/pasta-docs/wiki/Creating-a-Unit-Test-Module) page.
+
+Recall that we created eight black box tests that did not have an expected output, because we are going to check the output here.
+
+This test is similar (and actually a little bit more basic) than the default tests when using the "compare user output" option, however you can expand this test as much as you'd like.
+
+```java
+import static org.junit.Assert.*;
+import org.junit.Test;
+import pasta.PASTAJUnitTest;
+import java.io.File;
+import java.io.FileNotFoundException;
+
+public class EchoTest extends PASTAJUnitTest {
+    @Test
+    public void echoOneArg() {
+        checkOutput("echoOneArg", new String[] {"hello"});
+    }
+    @Test
+    public void echoMultipleArgs() {
+        checkOutput("echoMultipleArgs", new String[] {"a", "b", "c"});
+    }
+    @Test
+    public void echoQuotedArgs() {
+        checkOutput("echoQuotedArgs", new String[] {"a", "b c"});
+    }
+    @Test
+    public void echoEscapedQuotes() {
+        checkOutput("echoEscapedQuotes", new String[] {"a", "\"b", "c\""});
+    }
+    @Test
+    public void echoMixedQuotes() {
+        checkOutput("echoMixedQuotes", new String[] {"a", "b \"c\" d"});
+    }
+    @Test
+    public void echoSingleQuotes() {
+        checkOutput("echoSingleQuotes", new String[] {"a", "'b", "c'"});
+    }
+    @Test
+    public void echoCommas() {
+        checkOutput("echoCommas", new String[] {"a", "b,c"});
+    }
+    @Test
+    public void echoPipe() {
+        checkOutput("echoPipe", new String[] {"a", "b|c"});
+    }
+
+
+    private void checkTimeout(String testName) {
+        if(new File("usermeta", testName + ".timedout").exists()) {
+            fail("Your code timed out.");
+        }
+    }
+    private void checkSegfault(String testName) {
+        if(new File("usermeta", testName + ".segfault").exists()) {
+            fail("Your code caused a segmentation fault.");
+        }
+    }
+    
+    private void checkOutput(String testName, String[] expectedLines) {
+        checkTimeout(testName);
+        checkSegfault(testName);
+        
+        File outputFile = new File("userout", testName);
+        try {
+            String[] lines = readFileLines(outputFile);
+            assertArrayEquals(expectedLines, line);
+        } catch(FileNotFoundException e) {
+            // This shouldn't happen as long as the test module compiles.
+            fail("Output file not generated.");
+        }
+    }
+}
+```
