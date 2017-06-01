@@ -205,3 +205,7 @@ public class EchoTest extends PASTAJUnitTest {
     }
 }
 ```
+
+For each of the black box tests, we have created one JUnit test case (with the same name, but this is not necessary; the JUnit test name is the one that will display in the results). The test case does a basic check to see if the user timed out or caused a segfault, and if not then performs a JUnit `assertArrayEquals` on the lines of the output file, which has been read using `PASTAJUnitTest`'s `readFileLines` method.
+
+This file can now be uploaded to the Echo Test Command Line unit test module.
