@@ -162,13 +162,13 @@ public class EchoTest extends PASTAJUnitTest {
         checkOutput("echoEscapedQuotes", new String[] {"a", "\"b", "c\""});
     }
     @Test
-    public void echoMixedQuotes() {
-        checkOutput("echoMixedQuotes", new String[] {"a", "b \"c\" d"});
-    }
-    @Test
     public void echoSingleQuotes() {
         checkOutput("echoSingleQuotes", new String[] {"a", "'b", "c'"});
     }
+    @Test
+    public void echoMixedQuotes() {
+        checkOutput("echoMixedQuotes", new String[] {"a", "b \"c\" d"});
+    } 
     @Test
     public void echoCommas() {
         checkOutput("echoCommas", new String[] {"a", "b,c"});
