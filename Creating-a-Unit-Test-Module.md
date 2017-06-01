@@ -29,7 +29,7 @@ The unit test details page is broken down into several sections:
 <dd>In order to ensure the unit test module works, once you have set everything up, you need to do a test submission (see "Testing the module" section below). Once you have run a submission and the test shows results (regardless of whether the tests pass or fail), then you can mark the module as tested. All modules should be tested before being used in an assessment.</dd>
 <hr/>
 <dt>Custom JUnit Test Code - Upload code</dt>
-<dd>Upload custom testing code here. Custom JUnit tests are used when you want to do more than just compare the program output with the expected output, or when you want to interact with Java submissions. See [Writing a Custom JUnit Test](https://github.com/ctds-usyd/pasta-docs/wiki/Writing-a-Custom-JUnit-Test) for details on how to write these tests.</dd>
+<dd>Upload custom testing code here. Custom JUnit tests are used when you want to do more than just compare the program output with the expected output, or when you want to interact with Java submissions. See <a> href='https://github.com/ctds-usyd/pasta-docs/wiki/Writing-a-Custom-JUnit-Test'>Writing a Custom JUnit Test</a> for details on how to write these tests.</dd>
 <dt>Submission base directory</dt>
 <dd>If the submission is made up of parts, and only some of the submission is relevant to the unit testing code,
  then use this field to set an expected base directory. For example if the students will be submitting some code to be auto-tested, and then a set of data files, instruct the students to submit the code in a <code>src</code>
