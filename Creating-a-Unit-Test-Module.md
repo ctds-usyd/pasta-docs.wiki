@@ -6,10 +6,15 @@ A unit test module consists of two parts, both of which are optional:
 
 ## Execution Plan of Tests
 When a student submits their code, it is sent to the queue for execution. If there are unit test modules attached to the assessment that the student submitted to, the following happens for each unit test module in order to test the submission:
-1. The student's submission is compiled (if applicable to the submission language). 
-1. Any black box tests that define command line arguments or input to the program are executed on the student's program. All output here is recorded for later use.
 1. If any black box tests define expected output, PASTA generates JUnit tests to compare the expected output with the actual output (one per black box test case defined).
-1. If any custom JUnit tests are defined, that JUnit code is compiled and executed, while the student submission and output is still available for reading.
+1. The following files are all collected into the same location:
+    1. The student submission files
+    1. The code that executes black box tests
+    1. Any custom JUnit test code
+    1. Any accessory files
+1. All code is compiled together (extra separate compilation step if the submission language is not Java).
+1. Any black box tests that define command line arguments or input to the program are executed on the student's program. All output here is recorded for later use.
+1. If any custom JUnit tests are defined, that JUnit code is executed, while the student submission and output is still available for reading.
 
 ## Creating a Unit Test Module
 1. Click on the "Unit Tests" tab.
