@@ -16,6 +16,10 @@ When a student submits their code, it is sent to the queue for execution. If the
 1. Any black box tests that define command line arguments or input to the program are executed on the student's program. All output here is recorded for later use.
 1. If any custom JUnit tests are defined, that JUnit code is executed, while the student submission and output is still available for reading.
 
+This diagram shows how the parts work together:
+
+![test execution](https://github.com/ctds-usyd/pasta-docs/blob/master/images/test-execution.png)
+
 ## Creating a Unit Test Module
 1. Click on the "Unit Tests" tab.
 1. Click on the floating "+" button in the bottom-right.
