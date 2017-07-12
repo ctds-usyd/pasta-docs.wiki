@@ -71,20 +71,20 @@ This rule is met if the student is listed as one of the usernames.
 ### Release on a certain date
 A simple example. The assessment is to be released on 31st October, 2017 at midnight (the start of the day).
 
-![release example 1](https://github.com/ctds-usyd/pasta-docs/blob/master/images/release-example-1.png)
+![release example 1](https://raw.githubusercontent.com/ctds-usyd/pasta-docs/master/images/release-example-1.png)
 
 ### Release on a certain date to a certain class
 The assessment is to be released to "class1" on 31st October, 2017 at midnight (the start of the day).
 
-![release example 2](https://github.com/ctds-usyd/pasta-docs/blob/master/images/release-example-2.png)
+![release example 2](https://raw.githubusercontent.com/ctds-usyd/pasta-docs/master/images/release-example-2.png)
 
 ### Release to students who are excelling
 Suppose we have two assessments: "Echo Assignment" and "Timeout Assessment". These two assessments are relatively easy and you want students who have no problems with them to be given a more challenging task, but you don't want to give the challenging task to all students (so it does not put them off).
 
 The following rule releases the assessment to students who are getting full auto marks in either of the two assessments:
 
-![release example 3](https://github.com/ctds-usyd/pasta-docs/blob/master/images/release-example-3.png)
+![release example 3](https://raw.githubusercontent.com/ctds-usyd/pasta-docs/master/images/release-example-3.png)
 
 This long rule compressed down to the following explanation on the assessment details page:
 
-![release example 3 result](https://github.com/ctds-usyd/pasta-docs/blob/master/images/release-example-3-result.png)
+![release example 3 result](https://raw.githubusercontent.com/ctds-usyd/pasta-docs/master/images/release-example-3-result.png)
