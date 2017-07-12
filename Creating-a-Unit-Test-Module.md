@@ -18,7 +18,7 @@ When a student submits their code, it is sent to the queue for execution. If the
 
 This diagram shows how the parts work together:
 
-![test execution](https://github.com/ctds-usyd/pasta-docs/blob/master/images/test-execution.png)
+![test execution](https://raw.githubusercontent.com/ctds-usyd/pasta-docs/master/images/test-execution.png)
 
 ## Creating a Unit Test Module
 1. Click on the "Unit Tests" tab.
