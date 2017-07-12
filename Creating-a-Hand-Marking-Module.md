@@ -60,9 +60,9 @@ Add a hand marking module with the name "Echo Command Line". You will be taken t
 A couple of changes are required, however:
 1. Delete the "Code Reuse" row by clicking on the "Delete" link next to the row header, and then clicking "Confirm". Our students have not yet learned how to write functions, and so they will not have much code reuse in this assignment.
 1. Add another column by clicking on the "More columns" button. Rename the new column (the rightmost one) to "Good", and set the value to 0.75, which should make it the third column. The rubric should look something like this:  
-![hand marking empty](https://github.com/ctds-usyd/pasta-docs/blob/master/images/hand-marking-empty.png)
+![hand marking empty](https://raw.githubusercontent.com/ctds-usyd/pasta-docs/master/images/hand-marking-empty.png)
 1. Fill out the cells to give an appropriate description for each value of each area:  
-![hand marking filled](https://github.com/ctds-usyd/pasta-docs/blob/master/images/hand-marking-filled.png)
+![hand marking filled](https://raw.githubusercontent.com/ctds-usyd/pasta-docs/master/images/hand-marking-filled.png)
 1. Notice that the row weights are currently 0.2 and 0.4. When saving the changes, we will be informed that these values will be scaled to be out of 1 (which would result in values of 0.333... and 0.666... respectively). We want these two areas to be weighted equally, so will change them both to 0.5.
 
 This module is now ready to be added into the "Echo" assessment.
