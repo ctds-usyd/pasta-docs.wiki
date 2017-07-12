@@ -95,22 +95,22 @@ Our assessment "Echo" will be worth 10 marks, due at 5pm on 31/07/2017, and will
 
 In the list of all assessments (click on the "Assessments" tab), this is what now appears for our Echo assessment:
 
-![assessment create result](https://github.com/ctds-usyd/pasta-docs/blob/master/images/create-assessment-result.png)
+![assessment create result](https://raw.githubusercontent.com/ctds-usyd/pasta-docs/master/images/create-assessment-result.png)
 
 Note the gear icon, which indicates that the assessment has not yet had a release rule set. That means that no students can see this assessment.
 
 ### Filling in the details
 Now on the assessment details page, let's set the category to `Assignments` so that this Echo assessment appears in the Assignments category on the main page.
 
-![category change result](https://github.com/ctds-usyd/pasta-docs/blob/master/images/set-category-result.png)
+![category change result](https://raw.githubusercontent.com/ctds-usyd/pasta-docs/master/images/set-category-result.png)
 
 Our assessment is to be released on 01/10/2017, and only to one of the classes in our course. Perhaps each class will have its own assessment. Click on "Set release rule" to set this. We will need an "AND" rule for setting a requirement that both the specific date has passed and the student is in the class `class1`.
 
-![set release rule](https://github.com/ctds-usyd/pasta-docs/blob/master/images/set-release-rule.png)
+![set release rule](https://raw.githubusercontent.com/ctds-usyd/pasta-docs/master/images/set-release-rule.png)
 
 We will set a description of what the students need to do, along with a few examples:
 
-![set description](https://github.com/ctds-usyd/pasta-docs/blob/master/images/set-description.png)
+![set description](https://raw.githubusercontent.com/ctds-usyd/pasta-docs/master/images/set-description.png)
 
 Now we will set up a unit test module and a hand marking module for this assessment. See the respective pages on these tasks to see how they are set up:
 * [Creating a Unit Test Module](https://github.com/ctds-usyd/pasta-docs/wiki/Creating-a-Unit-Test-Module#example-unit-test-module)
@@ -118,7 +118,7 @@ Now we will set up a unit test module and a hand marking module for this assessm
 
 Once these are completed, they are to be worth equal marks (5 marks each in this case), so we will include them with equal weights:
 
-![select modules](https://github.com/ctds-usyd/pasta-docs/blob/master/images/select-modules.png)
+![select modules](https://raw.githubusercontent.com/ctds-usyd/pasta-docs/master/images/select-modules.png)
 
 Note that since we are using a module with simple input/output tests, we need to set the Solution Name for the assessment. Set that to `Echo`.
 
