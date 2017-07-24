@@ -1,4 +1,4 @@
-This page shows how to create a unit test module, and demonstrates the creation of a unit test module to continue the "Echo" example started on the [Creating an Assessment](https://github.com/ctds-usyd/pasta-docs/wiki/Creating-an-Assessment) page.
+This page shows how to create a unit test module, and demonstrates the creation of a unit test module to continue the "Echo" example started on the [Creating an Assessment](../Creating-an-Assessment) page.
 
 A unit test module consists of two parts, both of which are optional:
 1. The black box tests
