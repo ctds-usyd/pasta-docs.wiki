@@ -127,6 +127,7 @@ WIKIDOC TOCXSL -->
 
 <!-- WIKIDOC PDFONLY
 <h1>###_WIKIDOC_TITLE_###</h1>
+<h1>TITLE</h1>
 WIKIDOC PDFONLY -->
 
 PASTA is a submission tool that provides a platform for instructors to create code-based assessments for their students, and for students to manage their assessment submissions.
