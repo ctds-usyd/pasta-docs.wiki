@@ -15,9 +15,17 @@ WIKIDOC CONFIG -->
 <html>
  <head>
   <STYLE type='text/css'>
-	html { font-family: Verdana, Geneva, sans-serif; font-size: 13px; }
+	html { font-family: Verdana, Geneva, sans-serif; font-size: 18px; }
 	.covertitle { padding-top: 40%; text-align: right; font-size: 40px; }
 	.generated { font-size: 12px; }
+	
+	pre,p > code { background-color: #EEE; border: 1px solid black; border-radius: 5px; }
+	pre { margin: 0; padding: 1em; }
+	p > code { margin: 0; padding: 0 5px; }
+	div.sourceCode .java .kw, div.sourceCode .java .dt { color: purple; }
+	div.sourceCode .java .co { color: green; }
+	div.sourceCode .java .at { color: gray; }
+	div.sourceCode .java .st, div.sourceCode .java .sc { color: blue; }
 
 	table { border-collapse: collapse;  margin: 1em auto 1em auto; width: 90%; border: 1px solid #ccc; }
 	tr td:first-child { border-right: 1px solid #ccc; width: 2.5cm !important;  }
@@ -27,6 +35,8 @@ WIKIDOC CONFIG -->
 	h1 { page-break-before: always; font-size: 26.6px; }
 	h2 { margin-top: 3ex; font-size: 20px; }
 	h3 { margin-top: 3ex; 13.3px}
+
+	img { max-width: 21cm; }
 
 	.breakbefore { page-break-before: always; }
 	.wiki_only { display: none; }
